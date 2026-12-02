@@ -1,4 +1,4 @@
-;; spatial composition
+;; ideograph placement
 (L (meaning "left")
    (roles ("placement-specifier")))
 (R (meaning "right")
@@ -17,7 +17,7 @@
     (composition (B R))
     )
 
-;; word formation
+;; word position
 (PFX (meaning "prefix")
      (roles ("position-specifier")))
 (SFX (meaning "suffix")
@@ -32,7 +32,7 @@
 (RTT3 (meaning "Rotate 270 degrees clockwise")
       (roles ("orientation-modifier")))
 
-
+;; word formation
 (? (meaning "predicate")
    (roles (semantic-atom semantic-modifier)))
 (^ (meaning "list input")
@@ -59,8 +59,6 @@
             (semantic-modifier (meaning #f)))))
 
 (丿 (roles (semantic-modifier)))
-
-
 
 
 (亻 (meaning "derived collection")
@@ -91,3 +89,6 @@
     (roles (semantic-atom))
     (composition (阝 (semantic-modifier 丶)))
     (naming-rule (-> (collecitonof T) T* (collecitonof T))))
+
+
+
