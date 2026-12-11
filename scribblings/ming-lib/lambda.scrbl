@@ -2,7 +2,7 @@
 
 @(require ming/scribble
           (for-label racket
-                     ming/racket ming/kernel)
+                     ming/racket ming/lambda)
            scribble/example
            scribble-rainbow-delimiters
            racket/sandbox
@@ -14,15 +14,15 @@
 @script/rainbow-delimiters*
 
 @(define the-eval
-         (make-eval-factory '(ming ming/kernel)))
+         (make-eval-factory '(ming ming/lambda)))
 
 
 @script/rainbow-delimiters*
 
-@title[#:tag "ming-kernel"]{kernel of ming lang}
+@title[#:tag "ming-lambda"]{lambda of ming lang}
 
-@section{ming/kenel}
-@defmodule[ming/kernel]
+@section{ming/lambda}
+@defmodule[ming/lambda]
 The kernel methods and syntaxes of Ming.
 
 @deftogether[(
