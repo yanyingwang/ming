@@ -5,7 +5,7 @@
            ming/scribble
            )
 @(define the-eval
-         (make-eval-factory '(ming/racket/base ming/racket/list ming/racket/string ming/racket/function ming/kernel)))
+         (make-eval-factory '(ming/racket/base ming/racket/list ming/racket/string ming/racket/function ming/lambda)))
 
 @(require (file "../../private/scribble-styles/css/ming-fonts.css.rkt"))
 @css/ming-fonts
