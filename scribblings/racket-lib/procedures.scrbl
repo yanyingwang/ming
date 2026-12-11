@@ -1,6 +1,6 @@
 #lang scribble/manual
 
-@(require (for-label racket racket/function ming ming/kernel)
+@(require (for-label racket racket/function ming ming/lambda)
            scribble/eval
            ming/scribble
            )

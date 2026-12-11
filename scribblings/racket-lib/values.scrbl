@@ -1,11 +1,11 @@
 #lang scribble/manual
 
-@(require (for-label racket ming ming/kernel)
+@(require (for-label racket ming/base ming/lambda)
            scribble/eval
            ming/scribble
            )
 @(define the-eval
-         (make-eval-factory '(ming/racket/base ming/kernel)))
+         (make-eval-factory '(ming/racket/base ming/lambda)))
 
 @(require (file "../../private/scribble-styles/css/ming-fonts.css.rkt"))
 @css/ming-fonts
